@@ -28,4 +28,4 @@ The release passed **13 Worker tests and 7 Chromium tests** against isolated loc
 
 ---
 
-**Abdelrahman Waleed** · [Portfolio](https://abdelrahman-waleed17-portfolio.abdelwahab-k-9684.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/abdelrahmanwaleed17/)
+**Abdelrahman Waleed** · [Portfolio](https://abdelrahmanwaleed.pages.dev) · [LinkedIn](https://www.linkedin.com/in/abdelrahmanwaleed17/)
